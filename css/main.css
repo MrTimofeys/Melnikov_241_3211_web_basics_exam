@@ -1,0 +1,71 @@
+:root {
+  --lp-accent: #2f6fed;
+}
+
+#notifications .alert {
+  margin-bottom: 0.75rem;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.tutor-row-selected {
+  background: rgba(47, 111, 237, 0.12) !important;
+}
+
+.course-row-selected {
+  background: rgba(25, 135, 84, 0.12) !important;
+}
+
+.course-selected-badge {
+  font-size: 0.75rem;
+}
+
+.modal-dialog-scrollable .modal-content {
+  max-height: calc(100dvh - 1rem);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-dialog-scrollable .modal-header,
+.modal-dialog-scrollable .modal-footer {
+  flex: 0 0 auto;
+}
+
+.modal-dialog-scrollable .modal-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.modal-dialog-scrollable .modal-body {
+  max-height: calc(100vh - 12rem);
+  overflow-y: auto;
+  padding-bottom: 1rem;
+}
+
+@media (max-width: 576px) {
+  .modal-dialog {
+    margin: 0.25rem;
+    max-width: calc(100% - 0.5rem);
+  }
+  
+  .modal-dialog-scrollable .modal-body {
+    max-height: calc(100vh - 10rem);
+  }
+}
+
+@media (max-width: 992px) and (max-height: 700px) {
+  .modal-dialog-scrollable .modal-body {
+    max-height: calc(100vh - 11rem);
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  .modal-dialog-scrollable .modal-body {
+    max-height: -webkit-fill-available;
+    max-height: calc(-webkit-fill-available - 12rem);
+  }
+}
